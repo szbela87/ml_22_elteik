@@ -1,7 +1,7 @@
 # 2. projektfeladat – Mágneses alkatrészek automatizált minőségellenőrzése U-Nettel
 
 **Félév:** 2026/2027. tanév, őszi félév  
-**Beadási határidő:** 2026. december 19., 23:59  
+**Beadási határidő:** 2026. december 18., 23:59  
 **Beadandó:** egy lefuttatott Jupyter-notebook, `project2_XY.ipynb` néven. Az `XY` helyére a neved nagybetűs monogramját írd, például Kovács Anna esetén `project2_KA.ipynb`.
 
 ## A feladat célja
@@ -229,7 +229,7 @@ Az alábbi két lehetőség közül választhatsz egyet. A bónuszfeladatot ugya
 
 Egyetlen, elejétől végéig újrafuttatható **`project2_XY.ipynb`** notebookot adj be. Az elején add meg a nevedet, az adatforrást, a szükséges csomagokat, azok verzióit és a futtatás feltételeit. A notebook tartalmazza a kódot, a hét futás eredményeit, a tanulási görbéket, a teszteredményeket, a képi példákat és a szöveges értékelésedet. Az adathalmazt ne kelljen a notebookba beágyazni; a beszerzését és a szükséges mappaszerkezetet egyértelműen dokumentáld. A súlyállapotokat nem szükséges beadnod, de a notebookból legyenek újra előállíthatók. Mentés után nyisd meg a notebookot, és ellenőrizd, hogy a táblázatok és az ábrák újabb futtatás nélkül is olvashatók.
 
-Töltsd fel a notebookot a Google Drive-ra, és a megtekintési jogosultságot biztosító hivatkozást küldd el Teamsben, Canvasben vagy e-mailben **2026. december 19-én 23:59-ig**.
+Töltsd fel a notebookot a Google Drive-ra, és a megtekintési jogosultságot biztosító hivatkozást küldd el Teamsben, Canvasben vagy e-mailben **2026. december 18-án 23:59-ig**.
 
 ## Értékelési szempontok
 
