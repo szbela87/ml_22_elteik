@@ -68,7 +68,7 @@ A teszthalmazt a végső értékelésig ne használd modellválasztásra vagy hi
 
 ### 2. Vizsgáld meg a skip connectionök szerepét
 
-Készíts két konvolúciós hálót. Mindkettő egycsatornás képet fogadjon, és képpontonként egyetlen nyers kimeneti értéket (*logitot*) adjon. Kiindulásként használhatod a [11. heti szegmentálási notebookot](../het11/l11_sg.ipynb).
+Készíts két konvolúciós hálót. Mindkettő egycsatornás képet fogadjon, és képpontonként egyetlen nyers kimeneti értéket (*logitot*) adjon. Kiindulásként használhatod a [12. heti szegmentálási notebookot](https://drive.google.com/file/d/1gGmNbnZRIs6G8YLm007tV9mBD9UtHSQH/view?usp=sharing).
 
 | Háló | Hogyan jut el az információ a dekóderhez? |
 |---|---|
